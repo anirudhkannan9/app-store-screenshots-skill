@@ -1,0 +1,600 @@
+{
+ "iPhone-17/iPhone 17 Pro Max/iPhone 17 Pro Max - Cosmic Orange - Landscape.png": {
+  "size": [
+   3000,
+   1470
+  ],
+  "screen": {
+   "x": 66,
+   "y": 75,
+   "w": 2868,
+   "h": 1320,
+   "radius": 190
+  }
+ },
+ "iPhone-17/iPhone 17 Pro Max/iPhone 17 Pro Max - Cosmic Orange - Portrait.png": {
+  "size": [
+   1470,
+   3000
+  ],
+  "screen": {
+   "x": 75,
+   "y": 66,
+   "w": 1320,
+   "h": 2868,
+   "radius": 190
+  }
+ },
+ "iPhone-17/iPhone 17 Pro Max/iPhone 17 Pro Max - Deep Blue - Landscape.png": {
+  "size": [
+   3000,
+   1470
+  ],
+  "screen": {
+   "x": 66,
+   "y": 75,
+   "w": 2868,
+   "h": 1320,
+   "radius": 190
+  }
+ },
+ "iPhone-17/iPhone 17 Pro Max/iPhone 17 Pro Max - Deep Blue - Portrait.png": {
+  "size": [
+   1470,
+   3000
+  ],
+  "screen": {
+   "x": 75,
+   "y": 66,
+   "w": 1320,
+   "h": 2868,
+   "radius": 190
+  }
+ },
+ "iPhone-17/iPhone 17 Pro Max/iPhone 17 Pro Max - Silver - Landscape.png": {
+  "size": [
+   3000,
+   1470
+  ],
+  "screen": {
+   "x": 66,
+   "y": 75,
+   "w": 2868,
+   "h": 1320,
+   "radius": 190
+  }
+ },
+ "iPhone-17/iPhone 17 Pro Max/iPhone 17 Pro Max - Silver - Portrait.png": {
+  "size": [
+   1470,
+   3000
+  ],
+  "screen": {
+   "x": 75,
+   "y": 66,
+   "w": 1320,
+   "h": 2868,
+   "radius": 190
+  }
+ },
+ "iPhone-17/iPhone 17 Pro/iPhone 17 Pro - Cosmic Orange - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17 Pro/iPhone 17 Pro - Cosmic Orange - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17 Pro/iPhone 17 Pro - Deep Blue - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17 Pro/iPhone 17 Pro - Deep Blue - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17 Pro/iPhone 17 Pro - Silver - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17 Pro/iPhone 17 Pro - Silver - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - Black - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - Black - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - Lavender - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - Lavender - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - Mist Blue - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - Mist Blue - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - Sage - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - Sage - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - White - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone 17/iPhone 17 - White - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone Air/iPhone Air - Cloud White - Landscape.png": {
+  "size": [
+   2880,
+   1380
+  ],
+  "screen": {
+   "x": 72,
+   "y": 60,
+   "w": 2736,
+   "h": 1260,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone Air/iPhone Air - Cloud White - Portrait.png": {
+  "size": [
+   1380,
+   2880
+  ],
+  "screen": {
+   "x": 60,
+   "y": 72,
+   "w": 1260,
+   "h": 2736,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone Air/iPhone Air - Light Gold - Landscape.png": {
+  "size": [
+   2880,
+   1380
+  ],
+  "screen": {
+   "x": 72,
+   "y": 60,
+   "w": 2736,
+   "h": 1260,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone Air/iPhone Air - Light Gold - Portrait.png": {
+  "size": [
+   1380,
+   2880
+  ],
+  "screen": {
+   "x": 60,
+   "y": 72,
+   "w": 1260,
+   "h": 2736,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone Air/iPhone Air - Sky Blue - Landscape.png": {
+  "size": [
+   2880,
+   1380
+  ],
+  "screen": {
+   "x": 72,
+   "y": 60,
+   "w": 2736,
+   "h": 1260,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone Air/iPhone Air - Sky Blue - Portrait.png": {
+  "size": [
+   1380,
+   2880
+  ],
+  "screen": {
+   "x": 60,
+   "y": 72,
+   "w": 1260,
+   "h": 2736,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone Air/iPhone Air - Space Black - Landscape.png": {
+  "size": [
+   2880,
+   1380
+  ],
+  "screen": {
+   "x": 72,
+   "y": 60,
+   "w": 2736,
+   "h": 1260,
+   "radius": 188
+  }
+ },
+ "iPhone-17/iPhone Air/iPhone Air - Space Black - Portrait.png": {
+  "size": [
+   1380,
+   2880
+  ],
+  "screen": {
+   "x": 60,
+   "y": 72,
+   "w": 1260,
+   "h": 2736,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro/iPhone 18 Pro - Black - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro/iPhone 18 Pro - Black - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro/iPhone 18 Pro - Burgundy - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro/iPhone 18 Pro - Burgundy - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro/iPhone 18 Pro - Glacier - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro/iPhone 18 Pro - Glacier - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro/iPhone 18 Pro - Silver - Landscape.png": {
+  "size": [
+   2760,
+   1350
+  ],
+  "screen": {
+   "x": 69,
+   "y": 72,
+   "w": 2622,
+   "h": 1206,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro/iPhone 18 Pro - Silver - Portrait.png": {
+  "size": [
+   1350,
+   2760
+  ],
+  "screen": {
+   "x": 72,
+   "y": 69,
+   "w": 1206,
+   "h": 2622,
+   "radius": 188
+  }
+ },
+ "iPhone-18/iPhone 18 Pro Max/iPhone 18 Pro Max - Black - Landscape.png": {
+  "size": [
+   3000,
+   1470
+  ],
+  "screen": {
+   "x": 66,
+   "y": 75,
+   "w": 2868,
+   "h": 1320,
+   "radius": 190
+  }
+ },
+ "iPhone-18/iPhone 18 Pro Max/iPhone 18 Pro Max - Black - Portrait.png": {
+  "size": [
+   1470,
+   3000
+  ],
+  "screen": {
+   "x": 75,
+   "y": 66,
+   "w": 1320,
+   "h": 2868,
+   "radius": 190
+  }
+ },
+ "iPhone-18/iPhone 18 Pro Max/iPhone 18 Pro Max - Burgundy - Landscape.png": {
+  "size": [
+   3000,
+   1470
+  ],
+  "screen": {
+   "x": 66,
+   "y": 75,
+   "w": 2868,
+   "h": 1320,
+   "radius": 190
+  }
+ },
+ "iPhone-18/iPhone 18 Pro Max/iPhone 18 Pro Max - Burgundy - Portrait.png": {
+  "size": [
+   1470,
+   3000
+  ],
+  "screen": {
+   "x": 75,
+   "y": 66,
+   "w": 1320,
+   "h": 2868,
+   "radius": 190
+  }
+ },
+ "iPhone-18/iPhone 18 Pro Max/iPhone 18 Pro Max - Glacier - Landscape.png": {
+  "size": [
+   3000,
+   1470
+  ],
+  "screen": {
+   "x": 66,
+   "y": 75,
+   "w": 2868,
+   "h": 1320,
+   "radius": 190
+  }
+ },
+ "iPhone-18/iPhone 18 Pro Max/iPhone 18 Pro Max - Glacier - Portrait.png": {
+  "size": [
+   1470,
+   3000
+  ],
+  "screen": {
+   "x": 75,
+   "y": 66,
+   "w": 1320,
+   "h": 2868,
+   "radius": 190
+  }
+ },
+ "iPhone-18/iPhone 18 Pro Max/iPhone 18 Pro Max - Silver - Landscape.png": {
+  "size": [
+   3000,
+   1470
+  ],
+  "screen": {
+   "x": 66,
+   "y": 75,
+   "w": 2868,
+   "h": 1320,
+   "radius": 190
+  }
+ },
+ "iPhone-18/iPhone 18 Pro Max/iPhone 18 Pro Max - Silver - Portrait.png": {
+  "size": [
+   1470,
+   3000
+  ],
+  "screen": {
+   "x": 75,
+   "y": 66,
+   "w": 1320,
+   "h": 2868,
+   "radius": 190
+  }
+ }
+}

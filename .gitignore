@@ -1,0 +1,5 @@
+.DS_Store
+out/
+__pycache__/
+# Apple bezel images: not redistributable, download per assets/bezels/README.md
+skills/app-store-screenshots/assets/bezels/**/*.png
