@@ -1,6 +1,6 @@
 # Craft layer: composition recipes
 
-Canvas 1242×2688 (6.5"/6.7" portrait). Store shows ~3 frames across a phone screen, so each frame is read at roughly 120–380px wide. Everything below is calibrated against Setgraph, Victor AI, Ellie, Catchr and Reset sets in [`raw/`](https://github.com/anirudhkannan9/app-store-screenshots/tree/main/screenshot-first-company/raw).
+Canvas 1242×2688 (6.5"/6.7" portrait). Store shows ~3 frames across a phone screen, so each frame is read at roughly 120–380px wide. Everything below is calibrated against Setgraph, Victor AI, Ellie, Catchr and Reset sets in the public reference corpus ([`raw/`](https://github.com/anirudhkannan9/app-store-screenshots/tree/main/screenshot-first-company/raw)); the matching traces are in `references/traces/`.
 
 ## Measured norms (from references)
 

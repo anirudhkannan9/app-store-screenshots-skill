@@ -2,7 +2,7 @@
 
 An [Agent Skill](https://agentskills.io) for designing App Store / Play Store screenshot sets that convert: what each frame says and in what order (strategy), and how to compose frames that read like posters at store size (craft). It also includes a renderer that turns an HTML file of frames into upload-ready 1242×2688 PNGs plus a store-size review sheet.
 
-The method comes from The Screenshot First Company's annotated work. The full reference corpus (thinking traces, raw references) is at [anirudhkannan9/app-store-screenshots](https://github.com/anirudhkannan9/app-store-screenshots/tree/main/screenshot-first-company).
+The method comes from The Screenshot First Company's annotated work. Their 143 thinking traces (critiques, before/afters, explainers) ship inside the skill as text in `references/traces/`; the ~2,000 reference images they cite stay in the public corpus at [anirudhkannan9/app-store-screenshots](https://github.com/anirudhkannan9/app-store-screenshots/tree/main/screenshot-first-company) and are linked from each trace.
 
 ## Install
 
@@ -23,6 +23,7 @@ skills/app-store-screenshots/
 │   ├── strategy.md          frame order, A/B evidence, critique structure
 │   ├── craft.md             composition recipes per frame type
 │   ├── handoff.md           what HTML can't finish and what to export for Figma
+│   ├── traces/              143 studio thinking traces (images linked to the corpus)
 │   └── rendering.md         render setup + bezel snippet
 ├── scripts/render.py        HTML frames → App Store PNGs + review sheets
 └── assets/bezels/           bezels.json (screen cutouts); Apple PNGs downloaded separately

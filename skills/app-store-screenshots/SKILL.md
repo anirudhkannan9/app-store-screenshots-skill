@@ -10,7 +10,7 @@ metadata:
 
 # App Store screenshots
 
-Produce a 5–8 frame set that converts: strategy (what each frame says, in what order) + craft (poster-grade composition). Method distilled from The Screenshot First Company's annotated work; the corpus with every reference and thinking trace is public at https://github.com/anirudhkannan9/app-store-screenshots/tree/main/screenshot-first-company (start with `thinking-traces/INDEX.md`; clone it locally for faster reads).
+Produce a 5–8 frame set that converts: strategy (what each frame says, in what order) + craft (poster-grade composition). Method distilled from The Screenshot First Company's annotated work; the studio's 143 thinking traces (critiques, before/afters, explainers) are bundled in `references/traces/` (start with `references/traces/INDEX.md`). Each trace links its images to the public reference corpus at https://github.com/anirudhkannan9/app-store-screenshots/tree/main/screenshot-first-company; open an image when a trace's text isn't enough.
 
 **Two layers, two failure modes.** Strategy is learnable from the traces and an interview. Craft is where first drafts fail: they come out as *pages* (headline, gap, phone, polite margins) instead of *posters*. The craft axioms below exist because v1/v2 of a real set violated every one of them and v3, which applied them, was the first to read at store size.
 
@@ -51,7 +51,8 @@ Produce a 5–8 frame set that converts: strategy (what each frame says, in what
 
 ## Files
 
-- `references/strategy.md` — frame-order rules, A/B evidence, critique structure, with corpus pointers
+- `references/strategy.md` — frame-order rules, A/B evidence, critique structure, with trace pointers
+- `references/traces/` — the studio's thinking traces (text, bundled); `INDEX.md` lists all 143, images link to the public corpus
 - `references/craft.md` — composition recipes per frame type, measured from references
 - `scripts/render.py` — renders any frames HTML to App Store PNGs + review sheets
 - `references/rendering.md` — render setup, outputs, and the bezel HTML snippet

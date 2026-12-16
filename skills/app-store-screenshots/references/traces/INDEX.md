@@ -1,0 +1,146 @@
+# Thinking traces
+
+Posts where the studio explains *why* a set looks the way it does, critiques someone else's set, or shows before→after. Each file: full text, then the images in order with what they are.
+
+- [2024-03-14 · critique · ](2024-03-14-x-1768165745844740350-love-the-simplicity-of-your-shopping-list-and-its-unique-car.md) — Love the simplicity of your shopping list and its unique Carbon Footprint feature! 
+- [2024-03-16 · critique · ](2024-03-16-x-1768958374392000828-love-the-app-and-how-simple-the-screenshots-are-ideas-for-th.md) — Love the app and how simple the screenshots are! 
+- [2024-03-16 · critique · ](2024-03-16-x-1768980540449800678-goalkit-s-screenshot-design-is-so-cool-imo-could-be-improved.md) — Goalkit's screenshot design is so cool! 
+- [2024-03-18 · critique · ](2024-03-18-x-1769632253661810825-love-the-ui-it-feels-so-simple-and-great-excellent-work-you.md) — Love the UI! 
+- [2024-03-22 · critique · ](2024-03-22-x-1771205172615655770-we-love-the-style-of-prosper-s-screenshots-they-have-a-vibey.md) — We love the style of Prosper's screenshots! 
+- [2024-05-17 · before-after · WeAreOsome](2024-05-17-x-1791403769181471112-before-after-for-weareosome.md) — Before → After
+- [2024-05-21 · before-after · ](2024-05-21-x-1792842816990925108-before-after-design-concept-of-robinhood-investing-screensho.md) — Before → After
+- [2024-06-27 · before-after · ](2024-06-27-x-1806254277025014121-before-after-for-cardstock-app.md) — Before → After
+- [2024-07-10 · critique · ](2024-07-10-x-1810945099137945871-you-re-doing-an-important-job-with-this-app-to-make-your-scr.md) — You’re doing an important job with this app!
+- [2024-08-07 · explainer · ](2024-08-07-x-1821109077617078638-new-work-this-year-we-assisted-the-team-at-in-testing-severa.md) — New work 🌈
+- [2024-08-13 · before-after · ](2024-08-13-x-1823285276275552607-before-after-here-s-a-design-concept-we-tested-with-the-lovi.md) — Before → After
+- [2024-09-12 · explainer · ](2024-09-12-x-1834158476270195138-6-months-it-s-been-half-a-year-since-we-started-our-small-in.md) — 6 Months 🎉
+- [2024-09-18 · critique · ](2024-09-18-x-1836241701599613220-wow-you-ve-crafted-a-fantastic-app-with-a-great-product-inte.md) — Wow!
+- [2024-09-18 · critique · ](2024-09-18-x-1836243522485391641-lovely-app-you-re-doing-an-amazing-job-so-far-the-idea-of-sh.md) — Lovely app!
+- [2024-09-26 · before-after · ](2024-09-26-x-1839228668574577108-before-after-we-ve-partnered-with-the-whatcolor-team-to-reva.md) — Before → After
+- [2024-11-12 · before-after · family](2024-11-12-x-1856277558746325501-before-after-screenshots-concept-for-family-what-do-you-thin.md) — Before → After
+- [2024-11-15 · before-after · KEPL](2024-11-15-x-1857347879708586191-before-after-unused-concept-for-kepl-app-what-do-you-think.md) — Before → After
+- [2024-11-25 · before-after · Jamble](2024-11-25-x-1860971716954169762-before-after-screenshots-design-for-jamble-check-out-the-fre.md) — Before → After
+- [2024-12-04 · before-after · duolingo](2024-12-04-x-1864233202648514566-before-after-screenshots-concept-for-duolingo-what-do-you-th.md) — Before → After
+- [2024-12-10 · before-after · ](2024-12-10-x-1866409560275296517-before-after-we-want-to-share-a-concept-from-our-initial-a-b.md) — Before → After
+- [2025-03-17 · explainer · ](2025-03-17-x-1901559196660936932-1-year-milestone-our-design-studio-hit-its-first-anniversary.md) — 1 Year Milestone! 🎉
+- [2025-05-13 · explainer · ](2025-05-13-x-1922216256515805235-new-work-we-ve-just-completed-an-exhilarating-a-b-test-on-sc.md) — New work 🌈
+- [2025-05-15 · critique · ](2025-05-15-x-1922832627012137099-your-ai-app-has-real-character-own-it-let-your-screenshots-s.md) — Your AI app has real character—own it.
+- [2025-05-19 · critique · ](2025-05-19-x-1924575975070716057-great-app-concept-your-screenshots-currently-emphasize-featu.md) — Great app concept ✨ 
+- [2025-05-20 · critique · ](2025-05-20-x-1924872797064487413-lovely-idea-nicely-executed-but-right-now-it-s-tricky-to-gra.md) — Lovely idea, nicely executed! 
+- [2025-06-06 · explainer · ](2025-06-06-x-1930911549902004326-new-concept-last-month-we-tested-an-intriguing-app-concept-w.md) — New Concept 🌈
+- [2025-09-11 · critique · ](2025-09-11-x-1966196533034103105-you-ve-done-a-great-job-your-app-looks-fantastic-showcasing.md) — You’ve done a great job - your app looks fantastic!
+- [2025-09-14 · critique · ](2025-09-14-x-1967241633210020225-you-built-a-great-app-it-really-feels-like-something-meaning.md) — You built a great app - it really feels like something meaningful that could help a lot of young par
+- [2025-09-29 · before-after · ](2025-09-29-x-1972586939640590500-before-after-new-work-we-collaborated-with-sunflower-sober-t.md) — Before → After
+- [2025-11-13 · explainer · ](2025-11-13-x-1988909469636653248-new-work-we-collaborated-with-paired-to-improve-their-app-st.md) — New work 🌈
+- [2025-11-13 · explainer · ](2025-11-13-x-1988909500473201120-more-options-we-ve-tested-so-far-winners-in-a-b-tests-1-and.md) — More options we've tested so far:
+- [2025-11-20 · before-after · ](2025-11-20-x-1991446506726125977-before-after-new-screenshots-for-enhance-visuals-clarify-the.md) — Before → After
+- [2025-11-26 · before-after · jammable](2025-11-26-x-1993621033539223613-before-after-app-store-screenshots-for-jammable.md) — Before → After
+- [2025-12-05 · before-after · ](2025-12-05-x-1996881502442017215-12-uplift-in-conversion-rate-before-after-we-worked-closely.md) — ~12% uplift in conversion rate
+- [2025-12-31 · critique · ](2025-12-31-x-2006375103018541246-new-work-just-before-the-new-year-we-helped-frboulais-relaun.md) — New work 🌈
+- [2026-01-12 · before-after · ](2026-01-12-x-2010653308932034845-before-after-new-screenshots-for-askus-we-gave-the-product-a.md) — Before → After
+- [2026-01-28 · before-after · MCI](2026-01-28-x-2016451710609489990-before-after-app-store-screenshots-for-mci.md) — Before → After
+- [2026-02-06 · critique · Daimon](2026-02-06-x-2019713225114452013-app-store-screenshots-design-for-daimon-designed-alongside-t.md) — App Store screenshots design for Daimon
+- [2026-02-09 · before-after · Singit](2026-02-09-x-2020799351346589731-before-after-new-screenshots-for-singit-we-tested-a-variety.md) — Before → After
+- [2026-02-13 · before-after · Arise](2026-02-13-x-2022249154190389429-before-after-new-screenshots-for-arise-our-toughest-set-yet.md) — Before → After
+- [2026-02-16 · before-after · junglelearning_](2026-02-16-x-2023336842704412862-before-after-app-store-screenshots-for-junglelearning.md) — Before → After
+- [2026-03-04 · before-after · Daimon](2026-03-04-x-2029134020689436863-before-after-app-store-screenshots-for-daimon.md) — Before → After
+- [2026-03-12 · critique · ](2026-03-12-x-2032041186475851855-cool-app-right-now-the-screenshots-feel-a-bit-overwhelming-a.md) — Cool app! 
+- [2026-03-12 · critique · ](2026-03-12-x-2032044219930722750-nice-concept-the-screenshots-right-now-feel-bit-messy-there.md) — Nice concept!
+- [2026-03-12 · critique · ](2026-03-12-x-2032046484724846723-cute-mascot-the-bee-has-real-personality-but-right-now-the-s.md) — Cute mascot! The bee has real personality.
+- [2026-03-13 · critique · ](2026-03-13-x-2032292760091501017-always-great-to-see-your-work-ranjith-the-screenshots-are-so.md) — Always great to see your work, Ranjith!
+- [2026-03-13 · critique · ](2026-03-13-x-2032301312667500983-nice-app-but-right-now-the-screenshots-feel-overloaded-there.md) — Nice app! 
+- [2026-03-13 · critique · ](2026-03-13-x-2032306557556572441-beautiful-app-parth-bloom-has-that-rare-combo-of-thoughtful.md) — Beautiful app, Parth! 
+- [2026-03-16 · critique · ](2026-03-16-x-2033427044240117770-nice-app-concept-these-screenshots-have-the-same-problem-we.md) — Nice app concept!   
+- [2026-03-16 · critique · ](2026-03-16-x-2033428299364634858-love-the-app-icon-that-receipt-aesthetic-has-so-much-charact.md) — Love the app icon! That receipt aesthetic has so much character. It feels real and tactile.
+- [2026-03-17 · critique · ](2026-03-17-x-2033910052206350610-nice-app-love-the-icon-and-the-3d-elements-walk-more-scroll.md) — Nice app! 
+- [2026-03-17 · critique · ](2026-03-17-x-2033912363305603221-lovely-app-concept-this-is-a-cooking-app-but-the-screenshots.md) — Lovely app concept!
+- [2026-03-17 · critique · ](2026-03-17-x-2033915334462451851-such-a-cool-niche-quitting-caffeine-is-a-real-struggle-and-h.md) — Such a cool niche! 
+- [2026-03-17 · critique · ](2026-03-17-x-2033918566156886215-such-an-interesting-concept-personal-safety-app-with-a-socia.md) — Such an interesting concept! 
+- [2026-03-18 · before-after · Flooz](2026-03-18-x-2034209210104521085-before-after-app-store-screenshots-for-flooz.md) — Before → After
+- [2026-03-19 · critique · ](2026-03-19-x-2034605465787875472-lovely-app-learning-a-language-through-listening-and-transla.md) — Lovely app! Learning a language through listening and translating row by row is a really lovely appr
+- [2026-03-20 · critique · ](2026-03-20-x-2034910821357416779-lovely-app-given-how-much-irish-language-has-struggled-over.md) — Lovely app! Given how much Irish language has struggled over the past few hundred years, it's really
+- [2026-03-20 · critique · ](2026-03-20-x-2034916302318707121-cool-app-playlist-cover-art-is-such-a-fun-underserved-niche.md) — Cool app! Playlist cover art is such a fun, underserved niche.
+- [2026-03-20 · critique · ](2026-03-20-x-2034924264982552649-love-the-concept-life-planning-as-a-secret-agent-mission-is.md) — Love the concept! Life planning as a secret agent mission is genuinely unique and could be a real ho
+- [2026-03-24 · critique · ](2026-03-24-x-2036369212432888185-great-app-icon-the-green-and-gold-palette-in-that-icon-has-r.md) — Great app icon. The green and gold palette in that icon has real warmth to it.
+- [2026-03-24 · critique · ](2026-03-24-x-2036465445893710117-solid-concept-love-it-ai-conversation-practice-is-exactly-wh.md) — Solid concept! Love it! 
+- [2026-03-24 · critique · ](2026-03-24-x-2036466435728527867-nice-niche-the-screenshots-don-t-lean-into-the-main-idea-dai.md) — Nice niche!
+- [2026-03-24 · critique · ](2026-03-24-x-2036593814933307528-lovely-app-548-ratings-4-7-is-genuinely-solid-traction-and-n.md) — Lovely app! 548 ratings / 4.7 is genuinely solid traction and none of that social proof is making it
+- [2026-03-25 · critique · ](2026-03-25-x-2036595705155101162-cool-niche-customization-apps-live-and-die-by-their-visual-e.md) — Cool niche! Customization apps live and die by their visual energy, and right now the screenshots ar
+- [2026-03-25 · critique · ](2026-03-25-x-2036596901236351288-these-look-solid-for-a-conference-companion-no-notes-but-if.md) — These look solid for a conference companion, no notes.
+- [2026-03-26 · critique · ](2026-03-26-x-2037023130146005201-love-the-mascot-that-little-robot-has-real-personality-and-t.md) — Love the mascot! That little robot has real personality and the "just yap" positioning is genuinely 
+- [2026-03-26 · critique · ](2026-03-26-x-2037186900830937429-cute-app-the-cat-mascot-has-real-warmth-and-the-pastel-palet.md) — Cute app! The cat mascot has real warmth and the pastel palette fits the wellness vibe perfectly.
+- [2026-03-26 · critique · ](2026-03-26-x-2037190037209833584-nice-and-very-useful-app-the-real-photos-of-people-in-the-sh.md) — Nice and very useful app!
+- [2026-03-26 · critique · ](2026-03-26-x-2037196932150600120-ai-photo-generator-is-a-broad-category-if-you-plan-to-niche.md) — AI photo generator is a broad category. 
+- [2026-03-26 · critique · ](2026-03-26-x-2037198700242669917-strong-brand-identity-foundation-we-like-it-the-dark-gritty.md) — Strong brand identity foundation, we like it! The dark, gritty aesthetic is genuinely distinctive in
+- [2026-03-27 · critique · ](2026-03-27-x-2037490022287626433-lovely-app-and-screenshots-25k-ratings-at-4-9-is-one-of-the.md) — Lovely app and screenshots!
+- [2026-03-30 · critique · ](2026-03-30-x-2038516455294300256-good-instinct-moving-to-a-lighter-background-and-real-photog.md) — Good instinct moving to a lighter background and real photography on frame 1! That alone is already 
+- [2026-03-30 · critique · ](2026-03-30-x-2038528551738351892-lovely-app-and-the-new-set-is-already-a-step-up-from-the-cur.md) — Lovely app! 
+- [2026-03-31 · critique · ](2026-03-31-x-2038998591767998629-nice-app-concept-a-life-journal-that-tracks-meals-mood-and-m.md) — Nice app concept! A life journal that tracks meals, mood, and memories all in one place is genuinely
+- [2026-04-01 · critique · ](2026-04-01-x-2039233623707296151-okay-so-first-thing-that-fish-mascot-genuinely-adorable-it-s.md) — Okay so first thing, that fish mascot? Genuinely adorable! It's exactly the kind of thing that makes
+- [2026-04-13 · before-after · Catchr](2026-04-13-x-2043615279331291452-before-after-app-store-screenshots-for-catchr.md) — Before → After
+- [2026-05-01 · before-after · Tan AI](2026-05-01-x-2050137418968555869-before-after-app-store-screenshots-for-tan-ai.md) — Before → After
+- [2026-05-08 · critique · ](2026-05-08-x-2052782947451785404-love-the-mascot-the-blue-haired-character-has-real-personali.md) — Love the mascot, the blue-haired character has real personality. And frame 1 with the Trevi Fountain
+- [2026-05-08 · critique · ](2026-05-08-x-2052838459820351826-first-time-and-the-layout-has-good-foundation-two-phones-sid.md) — First time and the layout has good foundation. Two phones side by side reads cleanly and the cream p
+- [2026-05-10 · critique · ](2026-05-10-x-2053500518027219179-grisha-asked-us-for-a-quick-honest-take-so-here-it-is-whoisg.md) — Grisha asked us for a quick honest take, so here it is @whoisgrisha 🌈
+- [2026-05-20 · before-after · Jungle AI](2026-05-20-x-2057022786678436026-before-after-app-store-screenshots-for-jungle-ai.md) — Before → After
+- [2026-06-02 · critique · ](2026-06-02-x-2061874101333979408-good-question-from-emil406p-honest-answer-the-best-screensho.md) — Good question from @emil406p. Honest answer, the best screenshots find balance between things that p
+- [2026-06-05 · critique · ](2026-06-05-x-2063041413474893961-quentin-asked-for-an-honest-roast-here-it-is-quentinmerabet.md) — Quentin asked for an honest roast, here it is @QuentinMerabet 🙏
+- [2026-06-09 · explainer · ](2026-06-09-x-2064370418019135498-4-these-visuals-can-also-be-tested-with-product-page-optimiz.md) — 4/ These visuals can also be tested with Product Page Optimization. 
+- [2026-06-10 · critique · ](2026-06-10-x-2064539059926540397-created-these-app-store-screenshots-with-just-a-couple-of-pr.md) — created these App Store screenshots with just a couple of prompts
+- [2026-06-10 · critique · ](2026-06-10-x-2064607791017304473-fable-5-one-shotted-these-app-store-screenshots.md) — fable 5 one shotted these app store screenshots 🤯
+- [2026-06-25 · critique · ](2026-06-25-x-2070122858332688800-agreed-the-hard-part-is-everything-around-the-text-for-bump.md) — Agreed, the hard part is everything around the text. 
+- [2026-07-01 · critique · ](2026-07-01-x-2072329418706448530-the-widget-form-factor-could-be-a-great-hook-right-now-the-s.md) — The widget form factor could be a great hook.
+- [2026-07-01 · critique · ](2026-07-01-x-2072331238946324833-that-otter-is-genuinely-charming-it-s-the-first-thing-your-e.md) — That otter is genuinely charming. It's the first thing your eye lands on and it gives the app real p
+- [2026-07-02 · critique · ](2026-07-02-x-2072684335786864975-big-respect-for-coming-back-and-reworking-your-screenshots-t.md) — Big respect for coming back and reworking your screenshots. The jump from your last version you shar
+- [2026-07-02 · critique · ](2026-07-02-x-2072691319558832332-really-fun-app-concept-turning-the-world-into-a-collection-i.md) — Really fun app concept! Turning the world into a collection is a great hook, and the mascot you desi
+- [2026-07-02 · critique · ](2026-07-02-x-2072812283437219863-such-a-lovely-idea-and-never-let-a-friendship-quietly-fade-i.md) — Such a lovely idea! And "Never let a friendship quietly fade" is a beautiful line.
+- [2026-07-03 · before-after · Uxcel](2026-07-03-x-2072969103313449216-before-after-app-store-screenshots-for-uxcel.md) — Before → After
+- [2026-07-07 · critique · ](2026-07-07-x-2074607242465223086-nice-set-of-screenshots-the-hand-mockups-feel-real-and-your.md) — Nice set of screenshots! The hand mockups feel real and "Your year in fitness, beautifully wrapped" 
+- [2026-07-08 · critique · ](2026-07-08-x-2074850741324271986-love-the-concept-the-screenshots-undersell-it-though-this-is.md) — Love the concept! 
+- [2026-07-10 · critique · ](2026-07-10-x-2075598270705844484-handy-idea-for-the-app-everyone-copies-the-same-ten-things-a.md) — Handy idea for the app! Everyone copies the same ten things all day and nobody has a home for them.
+- [2026-07-12 · critique · ](2026-07-12-x-2076448683143426266-croc-has-real-charm-and-the-copy-is-genuinely-strong-stop-ov.md) — Croc has real charm, and the copy is genuinely strong. "Stop overthinking. Start moving." is exactly
+- [2026-07-15 · critique · ](2026-07-15-x-2077528835663315243-solid-set-already-you-did-the-smartest-thing-first-the-artwo.md) — Solid set already!
+- [2026-07-17 · critique · ](2026-07-17-x-2077909971539271924-that-cat-is-such-a-great-mascot-you-made-a-wonderful-job-mak.md) — That cat is such a great mascot! You made a wonderful job making it simple, but full of joy. Half th
+- [2026-07-20 · before-after · Uxcel](2026-07-20-x-2079129697582194876-before-after-app-store-screenshots-for-uxcel.md) — Before → After
+- [2026-07-22 · before-after · Daimon](2026-07-22-x-2079917368994877449-before-after-app-store-screenshots-for-daimon.md) — Before → After
+- [2026-07-29 · critique · ](2026-07-29-x-2082453971021557982-the-set-holds-together-one-palette-one-type-style-great-work.md) — The set holds together, one palette, one type style, great work so far! 
+- [2026-08-04 · critique · ](2026-08-04-x-2084463459513586160-sorry.md) — sorry
+- [2026-08-07 · explainer · ](2026-08-07-x-2085652180439101766-the-1st-app-store-screenshot-should-1-spark-emotion-2-show-v.md) — The 1st App Store screenshot should:
+- [2026-08-10 · before-after · Catchr](2026-08-10-x-2086740096699834679-before-after-app-store-screenshots-for-catchr.md) — Before → After
+- [2026-08-31 · before-after · Bookmate](2026-08-31-x-2094349483836641324-before-after-app-store-screenshots-for-bookmate-we-created-a.md) — Before → After
+- [2026-09-09 · before-after · Flooz](2026-09-09-x-2097740101824450702-before-after-app-store-screenshots-for-flooz.md) — Before → After
+- [2026-09-17 · explainer · ](2026-09-17-x-2100510076821705114-this-screenshot-concept-won-its-a-b-test-by-a-lot-for-catchr.md) — This screenshot concept won its A/B test by a lot.
+- [2026-09-25 · before-after · Golazo](2026-09-25-x-2103409253159469059-before-after-app-store-screenshots-for-golazo.md) — Before → After  
+- [2026-09-30 · before-after · Hezel](2026-09-30-x-2105221113298997553-before-after-app-store-screenshots-for-hezel.md) — Before → After  
+- [2026-10-06 · critique · raroque](2026-10-06-x-2107526853716254723-loved-working-on-ellie-with-raroque-the-idea-was-to-show-the.md) — loved working on ellie with @raroque 
+- [2026-10-07 · critique · ](2026-10-07-x-2107933722725286248-the-little-letter-guys-are-the-strongest-part-of-this-set-ri.md) — The little letter guys are the strongest part of this set. 
+- [2026-10-19 · before-after · Catchr](2026-10-19-x-2112106490748367346-before-after-new-app-store-screenshots-for-catchr-are-live.md) — Before → After ✨
+- [2026-10-23 · before-after · Ellie](2026-10-23-x-2113557409222324432-before-after-app-store-screenshots-for-ellie.md) — Before → After 
+- [2026-11-02 · explainer · ](2026-11-02-x-2117195017291005998-this-screenshot-concept-won-its-a-b-test-the-pitch-is-in-the.md) — This screenshot concept won its A/B test.
+- [2026-11-11 · critique · ](2026-11-11-x-2120486537791979980-nice-set-the-cream-paper-widgets-give-the-dates-a-nice-perso.md) — Nice set! the cream paper widgets give the dates a nice, personal feel.
+- [2026-11-11 · critique · ](2026-11-11-x-2120488721384358168-herbie-wildwood-nice-set-the-green-and-yellow-keep-the-set-b.md) — @herbie_wildwood Nice set! the green and yellow keep the set bright, and the headlines are easy to s
+- [2026-11-11 · critique · ](2026-11-11-x-2120488799671050545-nice-set-the-pastel-board-sits-nicely-against-the-dark-backg.md) — Nice set! the pastel board sits nicely against the dark background.
+- [2026-11-11 · critique · ](2026-11-11-x-2120489068756656158-nice-set-close-the-feed-open-your-day-is-a-strong-opener-two.md) — Nice set! "Close the feed. Open your day." is a strong opener.
+- [2026-11-11 · critique · ](2026-11-11-x-2120489090382463096-joinplatoapp-nice-set-the-cream-and-green-give-the-set-a-cal.md) — @joinplatoapp Nice set! the cream and green give the set a calm, consistent feel.
+- [2026-11-11 · critique · ](2026-11-11-x-2120493645958713772-shengomango-the-dog-with-the-toy-in-frame-1-is-a-great-opene.md) — @shengomango the dog with the toy in frame 1 is a great opener, warm and instantly "pet app". the or
+- [2026-11-11 · critique · ](2026-11-11-x-2120494109794140371-tymo-so-save-from-any-app-with-the-app-icons-floating-around.md) — @tymo_so "Save from any app" with the app icons floating around is a really clear frame, and the pur
+- [2026-11-11 · critique · ](2026-11-11-x-2120494790080950374-names-drawn-secrets-kept-is-such-a-good-line-and-the-italic.md) — "Names drawn. Secrets kept." is such a good line, and the italic serif gives the whole set a nice gi
+- [2026-11-11 · critique · ](2026-11-11-x-2120559213910876205-boxy37-the-dark-ui-and-rich-poster-art-look-so-good-together.md) — @boxy37 the dark UI and rich poster art look so good together, especially in the Ted Lasso frame. se
+- [2026-11-11 · critique · ](2026-11-11-x-2120576866100682824-seeing-the-lock-screen-notifications-under-your-payments-log.md) — seeing the lock screen notifications under “Your payments log themselves” makes the benefit instantl
+- [2026-11-20 · explainer · ](2026-11-20-x-2123718001400885567-yesterday-we-posted-ellie-s-new-app-store-screenshots-a-few.md) — Yesterday we posted Ellie's new App Store screenshots. 
+- [drib · set-concept · Duolingo: Language Learning](drib-dribbble-27104126-app-store-screenshots-concept-duolingo-language-learning.md) — ## A fresh visual concept for Duolingo's App Store presence
+- [drib · set · Weanie](drib-dribbble-27780380-app-store-screenshots-weanie.md) — A quit-smoking and vaping tracker built around weaning off slowly, from setting a quit timeline to c
+- [drib · set · Label AI](drib-dribbble-27804746-app-store-screenshots-label-ai.md) — A barcode scanner that gives food and beauty products a clear health score and shows how they affect
+- [drib · set · Golazo](drib-dribbble-27823094-app-store-screenshots-golazo.md) — A football draft game where you build a dream team, pick the right players and chase the cup.
+- [drib · set · Peggy](drib-dribbble-27823148-app-store-screenshots-peggy.md) — A parent assistant that turns school emails into calendar events so the whole family stays in sync.
+- [drib · set · Jammable](drib-dribbble-27823155-app-store-screenshots-jammable.md) — A music app for making mashups by mixing vocals with beats and fine tuning the result like a DJ.
+- [drib · set · Written](drib-dribbble-27823163-app-store-screenshots-written.md) — A reading app for new fiction straight from authors, where you can buy, read, collect and resell cop
+- [drib · set · GOLD](drib-dribbble-27851921-app-store-screenshots-gold.md) — A fashion deals app that drops a fresh batch of designer pieces every night for a short golden hour.
+- [drib · set · Splash](drib-dribbble-27865283-app-store-screenshots-splash.md) — A party games app with Truth or Dare, Werewolves, Find the Imposter and Who's Got the Bomb for group
+- [drib · set · Lightpage](drib-dribbble-27865426-app-store-screenshots-lightpage.md) — A journaling app that writes back, turning your notes into reflections and fresh reads you can relat
+- [drib · set · RAADR](drib-dribbble-27876498-app-store-screenshots-raadr.md) — A parental app that tracks kids' social media in real time and flags cyberbullying, harmful content 
+- [drib · set · Weanie](drib-dribbble-27876524-app-store-screenshots-weanie.md) — A smoking and vaping tracker for gradually weaning off, with a quit plan, session logging and progre
+- [drib · set · Status](drib-dribbble-27876543-app-store-screenshots-status.md) — Status is a fandom social simulation where you create a persona, post in fan communities, and earn c
+- [drib · set · Orbit](drib-dribbble-27889880-app-store-screenshots-orbit.md) — App Store screenshots for Orbit, a subscription tracker. Deep-purple panels with bold two-tone headl
+- [drib · set · Momence](drib-dribbble-27889907-app-store-screenshots-momence.md) — App Store screenshots for Momence, an app for booking fitness and wellness classes. Soft periwinkle 
+- [drib · set · Sparks](drib-dribbble-27895298-app-store-screenshots-sparks.md) — App Store screenshots for Sparks, a Sudoku game with a play-to-earn layer. Bright cobalt-blue panels

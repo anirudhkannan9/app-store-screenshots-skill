@@ -1,6 +1,6 @@
 # Strategy layer: what each frame says, in what order
 
-Evidence = [`thinking-traces/`](https://github.com/anirudhkannan9/app-store-screenshots/tree/main/screenshot-first-company/thinking-traces) (file names below are prefixes; `INDEX.md` lists all 140+). Read the cited trace before arguing with a rule.
+Evidence = `references/traces/` (bundled; file names below are prefixes, `references/traces/INDEX.md` lists all 143; images inside each trace link to the public corpus). Read the cited trace before arguing with a rule.
 
 ## Frame roles
 
